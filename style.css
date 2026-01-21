@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.menu{
+    position: fixed;
+    color: rgb(255, 7, 7);
+    text-align: center;
+    align-content: center;
+    background-color: rgb(243, 255, 8);
+    width: 100%;
+    height: 80px;
+    box-shadow: 2px 2px 2px 2px black;
+}
+h1{
+    font-size: 50px;
+    font-family: "Khmer", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.code1{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 60px;
+}
+.sidebar{
+    background-image: url(./bg.jpg);
+    background-size: cover;
+    margin-top: 100px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.child{
+    background-color: rgb(228, 0, 0);
+    width: 80%;
+    height: 800px;
+}
+.child1{
+    background-size: cover;
+    background-image: url(./array1.png);
+}
+.child2{
+    background-size: cover;
+    background-image: url(./array2.png);
+}
+.child3{
+    background-size: cover;
+    background-image: url(./array3.png);
+}
+.child4{
+    background-size: cover;
+    background-image: url(./array4.png);
+}
+.child5{
+    background-size: cover;
+    background-image: url(./array5.png);
+}
+.child6{
+    background-size: cover;
+    background-image: url(./array6.png);
+}
+.code2{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 60px;
+}
+.code3{
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.box{
+    background-color: black;
+    width: 80%;
+    height: 500px;
+}
+.box1{
+    background-size: cover;
+    background-image: url(./array7.png);
+}
+.box2{
+    width: 100%;
+    height: 300px;
+    background-image: url(./thank\ you.jpg);
+}
+.code4{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 60px;
+}
+
